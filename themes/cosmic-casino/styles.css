@@ -1,0 +1,24 @@
+:root{--bg:#efeafa;--text:#171033;--panel:#fff;--accent:#8a1f9c}
+@media (prefers-color-scheme:dark){:root:not(.scheme-light){--bg:#090616;--text:#f3eaff;--panel:#1a1233;--accent:#f2c14e;color-scheme:dark}}
+:root.scheme-dark{--bg:#090616;--text:#f3eaff;--panel:#1a1233;--accent:#f2c14e;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background-color:var(--bg);background-image:radial-gradient(rgb(128 100 190/.6) 1px,transparent 2px),radial-gradient(circle at 80% 15%,rgb(190 60 200/.22),transparent 50%);background-size:31px 33px,100% 100%;color:var(--text);font:17px/1.5 'Special Elite',serif;overflow-wrap:anywhere}
+.container{max-width:480px;margin:auto;padding:calc(24px + env(safe-area-inset-top)) 20px calc(24px + env(safe-area-inset-bottom));text-align:center}
+.art{width:min(200px,55vw);fill:none;stroke:var(--accent);stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.profile-pic{width:clamp(80px,24vw,112px);aspect-ratio:1;object-fit:cover;border-radius:50%;border:3px solid var(--accent)}
+.name{font:400 clamp(2rem,10vw,3.2rem)/1.25 Anton,serif;margin:12px 0 4px}
+.name i{display:inline-block;font-style:normal;padding:0 6px;margin:2px;background:#fff;color:#111}
+.name i:nth-child(3n){background:#a80d24;color:#fff;transform:rotate(5deg)}.name i:nth-child(3n+1){background:#111;color:#fff;transform:rotate(-5deg)}
+.name .word{display:inline-block;margin:0 8px}
+.description{text-wrap:balance}
+.links{display:grid;gap:16px;margin:28px 0}
+.link-button{display:block;min-height:52px;padding:13px 18px;background:var(--panel);color:var(--text);text-decoration:none;border:2px dashed var(--accent);border-radius:14px 3px;transition:transform .15s}
+
+.link-button:hover{transform:scale(1.03) rotate(1.5deg)}
+.link-latest-badge{display:inline-block;margin-right:8px;padding:0 6px;font-size:13px;background:var(--text);color:var(--bg)}
+.button-group{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.icon-button{display:grid;place-items:center;width:46px;height:46px;border:2px solid var(--accent);border-radius:50%;color:var(--text);text-decoration:none}
+a:focus-visible{outline:3px solid var(--text);outline-offset:3px}
+.footer{margin-top:32px;font-size:14px}.footer a{color:inherit}
+.language-switcher{display:flex;justify-content:center;gap:12px;padding-top:12px}.language-switcher a{color:inherit;padding:10px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
