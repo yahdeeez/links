@@ -9,7 +9,8 @@
 # Theme — directory under ./themes/. Built-ins:
 #   default | minimal-mono | editorial-serif | neo-brutalism
 #   glassmorphism | terminal-retro | paper-card | newsprint
-theme: glassmorphism
+#   NEW ONES BY CLAUDE -- street-oracle | violet-sigil | red-alert-grin | cosmic-casino
+theme: street-oracle
 
 # HTML <html lang> attribute
 lang: "en"
